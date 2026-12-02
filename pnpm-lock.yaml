@@ -55,7 +55,7 @@ importers:
         specifier: ^5.7.0
         version: 5.9.3
       vite:
-        specifier: ~8.1.7
+        specifier: ^8.0.5
         version: 8.1.7(@types/node@22.19.17)(jiti@2.6.1)
 
 packages:
